@@ -1,0 +1,9 @@
+.vercel
+.env
+.env.local
+.env.*.local
+**/.sh-runs/
+node_modules/
+.vscode/
+.github/
+
